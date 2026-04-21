@@ -77,7 +77,7 @@ export default function AboutUsClient() {
             }`}>
             <div className="inline-flex items-center gap-2 px-4 sm:px-5 py-1.5 sm:py-2 bg-blue-50 border border-blue-200 rounded-full">
               <Building2 className="w-3 sm:w-4 h-3 sm:h-4 text-blue-600" />
-              <span className="text-2xs sm:text-sm font-semibold text-blue-900">About TrueAutoCheck</span>
+              <span className="text-2xs sm:text-sm font-semibold text-blue-900">About AutoFactsCheck</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-gray-900 leading-tight">
@@ -263,7 +263,7 @@ export default function AboutUsClient() {
             </h2>
 
             <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-              Join millions of satisfied customers who trust TrueAutoCheck for comprehensive vehicle history reports. Start your journey with confidence today.
+              Join millions of satisfied customers who trust AutoFactsCheck for comprehensive vehicle history reports. Start your journey with confidence today.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center pt-4">
