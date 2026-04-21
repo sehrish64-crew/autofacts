@@ -57,11 +57,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const tmap = getTranslationsForLang(lang)
 
   return {
-    title: `TrueAutoCheck - ${tmap['banner_title'] || "Check any car's history"}`,
-    description: tmap['banner_subtitle'] || "VIN Check Can Save You Thousands — Get a Full Vehicle History Report",
+    title: `AutoFactsCheck - ${tmap['banner_title'] || "Check any car's history"}`,
     keywords: ['car history', 'vehicle report', 'VIN check', 'used car', 'vehicle history check', 'car background check'],
-    authors: [{ name: 'TrueAutoCheck' }],
-    creator: 'TrueAutoCheck',
+    authors: [{ name: 'AutoFactsCheck' }],
+    creator: 'AutoFactsCheck',
     icons: {
       icon: [
         { url: '/favicon.ico', sizes: '32x32', type: 'image/x-icon' },
@@ -71,12 +70,11 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     openGraph: {
       type: 'website',
-      url: 'https://trueautocheck.com',
-      title: `TrueAutoCheck - ${tmap['banner_title'] || "Check any car's history"}`,
-      description: tmap['banner_subtitle'] || "VIN Check Can Save You Thousands — Get a Full Vehicle History Report",
-      siteName: 'TrueAutoCheck',
+      url: 'https://autofactscheck.com',
+      title: `AutoFactsCheck - ${tmap['banner_title'] || "Check any car's history"}`,
+      siteName: 'AutoFactsCheck',
       images: [
-        { url: 'https://trueautocheck.com/banner-hero.png', width: 1200, height: 630 },
+        { url: 'https://autofactscheck.com/banner-hero.png', width: 1200, height: 630 },
       ],
     },
     twitter: {
@@ -84,7 +82,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: `TrueAutoCheck - ${tmap['banner_title'] || "Check any car's history"}`,
       description: tmap['banner_subtitle'] || "VIN Check Can Save You Thousands — Get a Full Vehicle History Report",
       images: [
-        { url: 'https://trueautocheck.com/banner-hero.png' },
+        { url: 'https://autofactscheck.com/banner-hero.png' },
       ],
     },
   }
@@ -105,7 +103,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaMarkup) }}
         />
-        <link rel="canonical" href="https://trueautocheck.com" />
+        <link rel="canonical" href="https://autofactscheck.com" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" type="image/x-icon" />
         <link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png" />
         <link rel="apple-touch-icon" href="/favicon-192.png" />

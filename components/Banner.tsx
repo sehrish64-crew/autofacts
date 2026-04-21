@@ -391,7 +391,7 @@ export default function Banner() {
 
             {/* Professional Footer */}
             <div className="bg-slate-50 px-8 py-4 border-t border-slate-200 text-center text-xs text-slate-500">
-              <p>TrueAutoCheck Vehicle Report • Report Generated from NHTSA Database</p>
+              <p>AutoFactsCheck Vehicle Report • Report Generated from NHTSA Database</p>
             </div>
           </div>
         </div>

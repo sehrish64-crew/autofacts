@@ -44,7 +44,7 @@ export default function FeaturesGrid() {
             Always Check the History of a Car Before Buying It
           </h2>
           <p className="text-xs sm:text-sm md:text-base lg:text-lg text-gray-600 leading-relaxed">
-            Uncover comprehensive insights with a TrueAutoCheck Vehicle History Report
+            Uncover comprehensive insights with an AutoFactsCheck Vehicle History Report
           </p>
         </div>
 
@@ -339,7 +339,7 @@ export default function FeaturesGrid() {
           <div>
             <h4 className="font-bold text-gray-900 mb-1 sm:mb-2 text-sm sm:text-base">Official NMVTIS Source</h4>
             <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-              TrueAutoCheck is an approved NMVTIS data provider. NMVTIS is a national database designed to protect consumers from fraud and unsafe vehicles, to prevent stolen vehicles from being resold, and to provide users with accurate and complete vehicle information.
+              AutoFactsCheck is an approved NMVTIS data provider. NMVTIS is a national database designed to protect consumers from fraud and unsafe vehicles, to prevent stolen vehicles from being resold, and to provide users with accurate and complete vehicle information.
             </p>
           </div>
         </div>

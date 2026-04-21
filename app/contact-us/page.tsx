@@ -5,8 +5,8 @@ import ContactUsClient from './contact-us-client'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Contact TrueAutoCheck - Customer Support',
-  description: 'Get in touch with TrueAutoCheck for any inquiries, support, or sales questions. Available 24/7 to help you.',
+  title: 'Contact AutoFactsCheck - Customer Support',
+  description: 'Get in touch with AutoFactsCheck for any inquiries, support, or sales questions. Available 24/7 to help you.',
   openGraph: {
     title: 'Contact TrueAutoCheck',
     description: 'Reach out to our customer support team for assistance with vehicle history reports.',

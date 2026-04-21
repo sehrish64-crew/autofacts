@@ -2,12 +2,12 @@ import type { Metadata } from 'next'
 import TermsPageClient from './terms-client'
 
 export const metadata: Metadata = {
-  title: 'Terms and Conditions - TrueAutoCheck',
-  description: 'Read the terms and conditions for using TrueAutoCheck services. Understand your rights and responsibilities.',
+  title: 'Terms and Conditions - AutoFactsCheck',
+  description: 'Read the terms and conditions for using AutoFactsCheck services. Understand your rights and responsibilities.',
   openGraph: {
     title: 'Terms and Conditions - TrueAutoCheck',
     description: 'Our terms explain the rules for using TrueAutoCheck vehicle history reports.',
-    url: 'https://trueautocheck.com/terms',
+    url: 'https://autofactscheck.com/terms',
     type: 'website',
   },
 }

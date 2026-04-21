@@ -22,7 +22,7 @@ export default function RefundPolicyPageClient() {
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900">Introduction to the Services</h2>
-            <p className="mt-3">These Terms and Conditions ("Agreement") form a legally binding contract between you ("Buyer", "you", or "your"), <strong>Paddle</strong> (as defined below), and <strong>Grace Globals LTD</strong> ("Supplier", "we", "our", or "us") and govern your use of the services provided via <strong>trueautocheck.com</strong>.</p>
+            <p className="mt-3">These Terms and Conditions ("Agreement") form a legally binding contract between you ("Buyer", "you", or "your"), <strong>Paddle</strong> (as defined below), and <strong>Grace Globals LTD</strong> ("Supplier", "we", "our", or "us") and govern your use of the services provided via <strong>autofactscheck.com</strong>.</p>
             <p className="mt-3"><strong>Paddle is the Merchant of Record and authorised reseller</strong> of the Products offered by Grace Globals LTD. This means that payments are processed by Paddle, but the Product is <strong>licensed and provided by Grace Globals LTD</strong>.</p>
             <p className="mt-3">By placing an order through Paddle, you agree to both:</p>
             <ul className="mt-3 space-y-2 list-disc list-inside">
@@ -63,7 +63,7 @@ export default function RefundPolicyPageClient() {
             <h2 className="text-2xl font-semibold text-gray-900">Contract Formation</h2>
             <p className="mt-3">A contract is formed when:</p>
             <ol className="mt-3 space-y-2 list-decimal list-inside">
-              <li>You select a Product on trueautocheck.com</li>
+              <li>You select a Product on autofactscheck.com</li>
               <li>You agree to the Supplier's terms</li>
               <li>Paddle issues an invoice or processes payment</li>
               <li>Payment is successfully completed and the Product is delivered</li>

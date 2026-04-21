@@ -2,7 +2,7 @@ import { ShieldAlert, CheckCircle, TrendingDown } from 'lucide-react'
 import Image from 'next/image'
 import { getTranslationsForLang } from '@/lib/translations'
 
-export default async function WhyTrueAutoCheck() {
+export default async function WhyAutoFactsCheck() {
   // Resolve language robustly (handle different shapes of next/headers in various runtimes)
   let lang = 'en'
   try {
@@ -31,7 +31,7 @@ export default async function WhyTrueAutoCheck() {
       if (match) lang = decodeURIComponent(match[1])
     }
   } catch (e) {
-    if (process.env.NODE_ENV !== 'production') console.warn('[i18n] Could not read cookies/headers in WhyTrueAutoCheck:', e)
+    if (process.env.NODE_ENV !== 'production') console.warn('[i18n] Could not read cookies/headers in WhyAutoFactsCheck:', e)
   }
 
   const tmap = getTranslationsForLang(lang)

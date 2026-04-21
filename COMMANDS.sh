@@ -1,9 +1,9 @@
 #!/bin/bash
-# TrueAutoCheck - Hostinger Deployment Command Reference
+# AutoFactsCheck - Hostinger Deployment Command Reference
 # Copy and paste these commands in order
 
 echo "╔═══════════════════════════════════════════════════════════════════════════════╗"
-echo "║                 TrueAutoCheck - Hostinger Deployment Commands                ║"
+echo "║                 AutoFactsCheck - Hostinger Deployment Commands                ║"
 echo "║                          Copy & Paste in Order                               ║"
 echo "╚═══════════════════════════════════════════════════════════════════════════════╝"
 
@@ -76,7 +76,7 @@ echo "# Clean up before zipping"
 echo "rm -r node_modules .next .git"
 echo ""
 echo "# Create zip file"
-echo "Compress-Archive -Path . -DestinationPath trueautocheck.zip"
+echo "Compress-Archive -Path . -DestinationPath autofactscheck.zip"
 echo ""
 echo "# Upload via FTP to public_html"
 echo "# Then extract on Hostinger"

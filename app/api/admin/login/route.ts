@@ -16,7 +16,7 @@ export async function POST(request: Request) {
     console.log('\n🔐 Login attempt with username:', username);
 
     // PRIMARY: Use environment variables for admin credentials (works immediately on Hostinger)
-    const envAdminEmail = process.env.ADMIN_EMAIL || 'admin@trueautocheck.com';
+    const envAdminEmail = process.env.ADMIN_EMAIL || 'admin@autofactscheck.com';
     const envAdminPass = process.env.ADMIN_PASSWORD || process.env.TEST_ADMIN_PASS || 'Admin123@Secure';
 
     console.log('✓ Checking against env credentials');
