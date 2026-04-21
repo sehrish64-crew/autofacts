@@ -32,7 +32,7 @@
   "banner_report_subtitle": "Complete vehicle history in seconds",
 
   "features_title": "We check what sellers won't tell you",
-  "features_subtitle": "TrueAutoCheck scans over a billion verified records to help you lower the risk of buying a used car – in just 55 seconds.",
+  "features_subtitle": "AutoFactsCheck scans over a billion verified records to help you lower the risk of buying a used car – in just 55 seconds.",
   "feature_spot_damage_title": "Spot damage and write-offs",
   "feature_spot_damage_desc": "We check over 300 million records to show you where and when the damage occurred, and what the repairs might have cost (if that data is available).",
   "feature_verify_mileage_title": "Verify actual mileage",
@@ -48,8 +48,8 @@
   "feature_disasters_title": "Check for weather-related damage",
   "feature_disasters_desc": "Our Natural Disasters data flags cars that may have been exposed to floods, storms, or other natural events – even if the damage is not visible.",
 
-  "why_title": "Why smart car buyers start with TrueAutoCheck",
-  "why_subtitle": "A TrueAutoCheck vehicle history report is your first step to knowing what's worth your money, what's worth your time, and what makes the best final choice.",
+  "why_title": "Why smart car buyers start with AutoFactsCheck",
+  "why_subtitle": "A AutoFactsCheck vehicle history report is your first step to knowing what's worth your money, what's worth your time, and what makes the best final choice.",
   "why_section1_title": "Prevent costly errors before they happen.",
   "why_section1_desc": "Detect previous damage, odometer tampering, and other expensive problems in advance — so you can avoid costly surprises down the road.",
   "why_section2_title": "Locate your ideal car more quickly.",
@@ -130,7 +130,7 @@
   "email_review_subject": "New Review",
 
   "testimonials_title": "Hear from people like you",
-  "testimonials_subtitle": "See why they're using TrueAutoCheck to make smarter car deals.",
+  "testimonials_subtitle": "See why they're using AutoFactsCheck to make smarter car deals.",
   "testimonials_add_review": "Add Review",
   "testimonials_trusted_title": "Trusted by millions worldwide",
   "testimonials_trusted_subtitle": "Join thousands of satisfied customers who made informed decisions",
@@ -187,7 +187,7 @@
   "refund_contact_title": "Contact",
   "refund_contact_paragraph": "For refund requests, please use the contact form or email our support team with the order number and issue.",
 
-  "copyright": "© {{year}} TrueAutoCheck. All rights reserved.",
+  "copyright": "© {{year}} AutoFactsCheck. All rights reserved.",
   "review_name_label": "Your Name",
   "review_name_placeholder": "John Doe",
   "review_email_label": "Email Address",
