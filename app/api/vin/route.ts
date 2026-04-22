@@ -73,7 +73,7 @@ async function fetchUSVINData(vin: string) {
       response = await fetch(apiUrl, {
         signal: controller.signal,
         headers: {
-          'User-Agent': 'AutoFactsCheck/1.0',
+          'User-Agent': 'AutoRevealed/1.0',
           'Accept': 'application/json',
         },
       });

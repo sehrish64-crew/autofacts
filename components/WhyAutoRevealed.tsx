@@ -16,7 +16,7 @@ import { useTranslations } from '@/lib/translations'
 
 SwiperCore.use([Navigation, Autoplay]);
 
-export default function WhyAutoRevealed() {
+export default function WhyAutoFactsCheck() {
   const [isFormOpen, setIsFormOpen] = useState(false)
   const [isVisible, setIsVisible] = useState(false)
   const { t } = useTranslations()
@@ -26,7 +26,7 @@ export default function WhyAutoRevealed() {
   }, [])
 
   return (
-    <section className="py-16 md:py-24 bg-gradient-to-b from-slate-50 via-white to-red-50 overflow-hidden">
+    <section className="py-16 md:py-24 bg-gradient-to-b from-slate-50 via-white to-[#b1a7a6]/10 overflow-hidden">
       <div className="container mx-auto px-6">
 
         {/* HEADER */}
@@ -49,7 +49,7 @@ export default function WhyAutoRevealed() {
             priority
           />
 
-          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-[#780000]/40"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-[#b1a7a6]/40"></div>
 
           {/* CONTENT */}
           <div className={`absolute inset-0 flex items-center justify-start transition-all duration-1000 ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
@@ -59,23 +59,22 @@ export default function WhyAutoRevealed() {
                 <div className="text-3xl md:text-5xl font-bold text-white">
                   Starting from
                 </div>
-                <div className="text-4xl md:text-6xl font-bold text-[#780000] drop-shadow-lg">
+                <div className="text-4xl md:text-6xl font-bold text-[#b1a7a6] drop-shadow-lg">
                   $40
                 </div>
               </div>
 
               <div>
                 <p className="text-white text-lg font-semibold">
-                  for a vehicle history report
+                  For a vehicle history report
                 </p>
                 <p className="text-white/80 text-sm md:text-base">
-                  Verify VIN and avoid risky car purchases before you buy.
-                </p>
+Check the VIN information to avoid buying a risky vehicle.                </p>
               </div>
 
               <button
                 onClick={() => setIsFormOpen(true)}
-                className="px-6 py-3 bg-gradient-to-r from-[#780000] to-red-700 text-white font-bold rounded-xl shadow-lg hover:scale-105 transition-all duration-300"
+                className="px-6 py-3 bg-gradient-to-r from-[#b1a7a6] to-[#8f8685] text-white font-bold rounded-xl shadow-lg hover:scale-105 transition-all duration-300"
               >
                 Check VIN Now
               </button>
@@ -92,28 +91,28 @@ export default function WhyAutoRevealed() {
               title: "Verification Method",
               value: "By VIN & Plate",
               icon: "✓",
-              color: "#780000"
+              color: "#b1a7a6"
             },
             {
               title: "Daily Searches",
               value: "45K+",
               icon: "↗",
-              color: "#9b111e"
+              color: "#9f9695"
             },
             {
               title: "Data Sources",
               value: "70+",
               icon: "⊕",
-              color: "#c1121f"
+              color: "#8f8685"
             },
             {
               title: "Report Scope",
               value: "Complete History",
               icon: "◆",
-              color: "#780000"
+              color: "#b1a7a6"
             }
           ].map((item, i) => (
-            <div key={i} className="bg-white rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition-all border border-red-100">
+            <div key={i} className="bg-white rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition-all border border-[#b1a7a6]/20">
 
               <div
                 className="w-12 h-12 rounded-xl flex items-center justify-center text-white font-bold mb-4"
@@ -132,7 +131,7 @@ export default function WhyAutoRevealed() {
         {/* TRUST SECTION */}
         <div className="mt-20 rounded-3xl overflow-hidden relative">
 
-          <div className="absolute inset-0 bg-gradient-to-r from-[#780000] via-red-800 to-black"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-[#b1a7a6] via-[#8f8685] to-black"></div>
 
           <div className="relative p-10 md:p-16 text-white grid md:grid-cols-2 gap-10">
 

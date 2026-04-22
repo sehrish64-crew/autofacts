@@ -47,9 +47,9 @@ Database: Configured (check /api/test-db)`}
         <h2>⚠️ For ScamAdvisor</h2>
         <p>If ScamAdvisor still cannot analyze the site:</p>
         <ol>
-          <li>Make sure <strong>robots.txt</strong> is accessible: https://autofactscheck.com/robots.txt</li>
-          <li>Check <strong>sitemap.xml</strong> is valid: https://autofactscheck.com/sitemap.xml</li>
-          <li>Ensure main page loads without errors: https://autofactscheck.com/</li>
+          <li>Make sure <strong>robots.txt</strong> is accessible: https://AutoRevealed.com/robots.txt</li>
+          <li>Check <strong>sitemap.xml</strong> is valid: https://AutoRevealed.com/sitemap.xml</li>
+          <li>Ensure main page loads without errors: https://AutoRevealed.com/</li>
           <li>Check that <strong>/api</strong> endpoints are working</li>
           <li>Wait 24-48 hours and resubmit to ScamAdvisor</li>
         </ol>

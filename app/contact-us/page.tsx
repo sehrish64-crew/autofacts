@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact AutoRevealed',
     description: 'Reach out to our customer support team for assistance with vehicle history reports.',
-    url: 'https://autorevealed.com/contact-us',
+    url: 'https://AutoRevealed.com/contact-us',
     type: 'website',
   },
 }

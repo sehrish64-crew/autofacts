@@ -59,7 +59,7 @@ export default function HowItWorks() {
   return (
     <section
       ref={sectionRef}
-      className="py-12 sm:py-16 md:py-24 bg-gradient-to-br from-[#780000]/10 via-white to-[#780000]/5 relative overflow-hidden"
+      className="py-12 sm:py-16 md:py-24 bg-gradient-to-br from-[#b1a7a6]/10 via-white to-[#b1a7a6]/5 relative overflow-hidden"
     >
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
 
@@ -91,9 +91,9 @@ export default function HowItWorks() {
 
                   {/* NUMBER BADGE */}
                   <div className="relative">
-                    <div className="absolute inset-0 bg-[#780000] blur-xl opacity-30 rounded-2xl"></div>
+                    <div className="absolute inset-0 bg-[#b1a7a6] blur-xl opacity-30 rounded-2xl"></div>
 
-                    <div className="w-16 h-16 bg-[#780000] rounded-2xl flex items-center justify-center shadow-lg hover:scale-110 transition">
+                    <div className="w-16 h-16 bg-[#b1a7a6] rounded-2xl flex items-center justify-center shadow-lg hover:scale-110 transition">
                       <span className="text-white text-2xl font-bold">
                         {step.number}
                       </span>
@@ -103,7 +103,7 @@ export default function HowItWorks() {
                   {/* CONTENT */}
                   <div>
 
-                    <h3 className="text-lg font-bold text-gray-900 mb-2 hover:text-[#780000] transition">
+                    <h3 className="text-lg font-bold text-gray-900 mb-2 hover:text-[#b1a7a6] transition">
                       {t(step.titleKey)}
                     </h3>
 
@@ -113,7 +113,7 @@ export default function HowItWorks() {
 
                     <a
                       href="#"
-                      className="inline-flex items-center gap-2 text-[#780000] font-semibold hover:opacity-80"
+                      className="inline-flex items-center gap-2 text-[#b1a7a6] font-semibold hover:opacity-80"
                     >
                       {t(step.linkKey)}
                       <ArrowRight className="w-4 h-4" />
@@ -133,7 +133,7 @@ export default function HowItWorks() {
         <div className="text-center mt-12">
           <Link
             href="/pricing"
-            className="inline-flex items-center gap-2 bg-[#780000] hover:bg-[#5a0000] text-white font-bold px-8 py-4 rounded-full transition hover:scale-105"
+            className="inline-flex items-center gap-2 bg-[#b1a7a6] hover:bg-[#8f8685] text-white font-bold px-8 py-4 rounded-full transition hover:scale-105"
           >
             {t('howitworks_cta')}
             <ArrowRight className="w-5 h-5" />

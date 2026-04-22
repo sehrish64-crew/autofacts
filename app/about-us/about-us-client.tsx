@@ -7,6 +7,8 @@ import {
 } from 'lucide-react'
 import Image from 'next/image'
 
+const PRIMARY = "#b1a7a6"
+
 const stats = [
   { value: 900, suffix: '+', label: 'Data Sources Worldwide', icon: Database },
   { value: 5, suffix: 'M+', label: 'Vehicle Reports Delivered', icon: CheckCircle2 },
@@ -17,27 +19,27 @@ const stats = [
 const values = [
   {
     icon: Shield,
-    title: 'Verified & Trusted Data',
+    title: 'Reliable & Verified Vehicle Data',
     description:
-      'We collect and analyze vehicle data from trusted global databases to ensure every report is accurate, reliable, and up to date.'
+      'We source vehicle information from trusted global databases to ensure every report is accurate, verified, and continuously updated for your peace of mind.'
   },
   {
     icon: Users,
-    title: 'Built for Buyers & Sellers',
+    title: 'Designed for Buyers & Sellers',
     description:
-      'Our platform helps both buyers and sellers make confident decisions with complete transparency and reduced risk.'
+      'Our platform empowers both buyers and sellers with full transparency, helping them make safe, confident, and informed decisions every time.'
   },
   {
     icon: Eye,
-    title: 'Full Vehicle Transparency',
+    title: 'Complete Transparency Report',
     description:
-      'From accident history to mileage checks, we reveal the complete truth behind every vehicle before you buy.'
+      'We uncover full vehicle history including accidents, mileage records, ownership changes, and hidden issues before you make a purchase.'
   },
   {
     icon: Zap,
-    title: 'Fast Digital Reports',
+    title: 'Instant Digital Reports',
     description:
-      'Instant online reports powered by advanced technology so you can make decisions without delays.'
+      'Get fast, real-time vehicle reports powered by advanced systems so you never have to wait when making important decisions.'
   }
 ]
 
@@ -76,22 +78,22 @@ export default function AboutUsClient() {
     <div className="bg-white">
 
       {/* HERO */}
-      <div className="relative overflow-hidden bg-gradient-to-br from-[#780000]/10 via-white to-gray-50">
+      <div className="relative overflow-hidden bg-gradient-to-br from-[#b1a7a6]/10 via-white to-gray-50">
 
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,#78000015,transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,#b1a7a615,transparent_60%)]" />
 
         <div className="container mx-auto px-4 py-20 text-center max-w-4xl">
 
-          <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#780000]/10 text-[#780000] font-semibold border border-[#780000]/20">
-            <Shield size={16} /> About AutoRevealed
+          <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#b1a7a6]/10 text-[#b1a7a6] font-semibold border border-[#b1a7a6]/20">
+            <Shield size={16} /> About AutoFactsCheck
           </span>
 
           <h1 className="text-4xl md:text-6xl font-extrabold mt-6 leading-tight">
-            Driving <span className="text-[#780000]">Trust</span> Through Vehicle Data
+            Driving <span className="text-[#b1a7a6]">Trust</span> Through Vehicle Data
           </h1>
 
           <p className="text-gray-600 mt-5 text-lg">
-            AutoRevealed is a digital vehicle history platform built to help people make safer,
+            AutoFactsCheck is a digital vehicle history platform built to help people make safer,
             smarter, and more transparent car buying decisions.
           </p>
 
@@ -105,10 +107,10 @@ export default function AboutUsClient() {
           {stats.map((s, i) => (
             <div
               key={i}
-              className="group bg-white border border-gray-200 rounded-2xl p-6 text-center shadow-sm hover:shadow-xl hover:border-[#780000]/30 transition-all"
+              className="group bg-white border border-gray-200 rounded-2xl p-6 text-center shadow-sm hover:shadow-xl hover:border-[#b1a7a6]/30 transition-all"
             >
-              <div className="w-12 h-12 mx-auto rounded-xl bg-[#780000]/10 flex items-center justify-center group-hover:scale-110 transition">
-                <s.icon className="text-[#780000]" />
+              <div className="w-12 h-12 mx-auto rounded-xl bg-[#b1a7a6]/10 flex items-center justify-center group-hover:scale-110 transition">
+                <s.icon className="text-[#b1a7a6]" />
               </div>
 
               <h2 className="text-3xl font-bold mt-3 text-gray-900">
@@ -128,12 +130,12 @@ export default function AboutUsClient() {
           <div className="space-y-5">
 
             <h2 className="text-3xl md:text-5xl font-bold">
-              Why We Built <span className="text-[#780000]">AutoRevealed</span>
+              Why We Built <span className="text-[#b1a7a6]">AutoFactsCheck</span>
             </h2>
 
             <p className="text-gray-600 leading-relaxed">
               Buying a used car can be risky. Hidden accidents, mileage fraud, and incomplete history
-              often lead to financial loss. We created AutoRevealed to solve this problem.
+              often lead to financial loss. We created AutoFactsCheck to solve this problem.
             </p>
 
             <p className="text-gray-600">
@@ -143,17 +145,17 @@ export default function AboutUsClient() {
 
             <div className="flex gap-4 pt-2">
               <div className="flex items-center gap-2 text-gray-700">
-                <Award className="text-[#780000]" /> Trusted Reports
+                <Award className="text-[#b1a7a6]" /> Trusted Reports
               </div>
               <div className="flex items-center gap-2 text-gray-700">
-                <Heart className="text-[#780000]" /> User Focused
+                <Heart className="text-[#b1a7a6]" /> User Focused
               </div>
             </div>
 
           </div>
 
           <div className="relative">
-            <div className="absolute -inset-4 bg-[#780000]/10 rounded-3xl blur-2xl"></div>
+            <div className="absolute -inset-4 bg-[#b1a7a6]/10 rounded-3xl blur-2xl"></div>
 
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border">
               <Image
@@ -182,7 +184,7 @@ export default function AboutUsClient() {
 
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold">
-            Our <span className="text-[#780000]">Core Values</span>
+            Our <span className="text-[#b1a7a6]">Core Values</span>
           </h2>
           <p className="text-gray-600 mt-3">
             The principles that define how we build trust and deliver value
@@ -194,10 +196,10 @@ export default function AboutUsClient() {
           {values.map((v, i) => (
             <div
               key={i}
-              className="p-6 rounded-2xl border bg-white hover:shadow-xl hover:border-[#780000]/30 transition"
+              className="p-6 rounded-2xl border bg-white hover:shadow-xl hover:border-[#b1a7a6]/30 transition"
             >
-              <div className="w-12 h-12 rounded-xl bg-[#780000]/10 flex items-center justify-center mb-4">
-                <v.icon className="text-[#780000]" />
+              <div className="w-12 h-12 rounded-xl bg-[#b1a7a6]/10 flex items-center justify-center mb-4">
+                <v.icon className="text-[#b1a7a6]" />
               </div>
 
               <h3 className="text-xl font-bold">{v.title}</h3>
@@ -209,7 +211,7 @@ export default function AboutUsClient() {
       </div>
 
       {/* CTA */}
-      <div className="bg-gradient-to-r from-[#780000] to-black py-16 text-center text-white">
+      <div className="bg-gradient-to-r from-[#b1a7a6] to-black py-16 text-center text-white">
 
         <h2 className="text-3xl md:text-5xl font-bold">
           Start Your Vehicle Check Today
@@ -219,7 +221,7 @@ export default function AboutUsClient() {
           Get instant reports and protect yourself from risky car purchases
         </p>
 
-        <button className="mt-6 bg-white text-[#780000] hover:bg-gray-200 font-bold px-8 py-3 rounded-xl">
+        <button className="mt-6 bg-white text-[#b1a7a6] hover:bg-gray-200 font-bold px-8 py-3 rounded-xl">
           Get Report Now
         </button>
 

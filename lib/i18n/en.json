@@ -140,7 +140,28 @@
   "email_contact_subject": "Contact Form Submission",
   "email_review_subject": "New Review",
 
-  "testimonials_title": "Trusted by real car buyers",
+  "howitworks_title": "Check a Vehicle Full History in 4 Simple Steps",
+  "howitworks_subtitle": "Get complete vehicle insights including ownership, mileage accuracy, accident history, and theft records in seconds.",
+
+  "howitworks_step1_title": "Enter Vehicle Details",
+  "howitworks_step1_desc": "Start by entering the VIN or license plate number to begin your vehicle report.",
+  "howitworks_step1_link": "Start Search",
+
+  "howitworks_step2_title": "Instant Data Scan",
+  "howitworks_step2_desc": "We instantly scan global databases to collect verified vehicle history information.",
+  "howitworks_step2_link": "View Process",
+
+  "howitworks_step3_title": "Get Full History Report",
+  "howitworks_step3_desc": "Access detailed records including ownership, mileage, accidents, and damage reports.",
+  "howitworks_step3_link": "See Report",
+
+  "howitworks_step4_title": "Make a Confident Decision",
+  "howitworks_step4_desc": "Use verified insights to avoid risky or stolen vehicles and buy smarter.",
+  "howitworks_step4_link": "Buy Smart",
+
+  "howitworks_cta": "Get Your Vehicle Report Now",
+
+  "testimonials_title": "Trusted by real buyers worldwide",
   "testimonials_subtitle": "See how AutoFactsCheck helps people make smarter and safer vehicle decisions.",
   "testimonials_add_review": "Write a Review",
   "testimonials_trusted_title": "Trusted by users worldwide",

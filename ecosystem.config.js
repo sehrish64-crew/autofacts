@@ -10,7 +10,7 @@
 module.exports = {
   apps: [
     {
-      name: 'autorevealed',
+      name: 'AutoRevealed',
       script: 'hostinger-start.js',
       args: [],
       cwd: __dirname,

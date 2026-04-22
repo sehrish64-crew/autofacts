@@ -24,37 +24,37 @@ export default function Footer() {
   const [hoveredSocial, setHoveredSocial] = useState<string | null>(null)
 
   return (
-    <footer className="relative overflow-hidden text-white bg-gradient-to-b from-black via-[#120000] to-black">
+    <footer className="relative overflow-hidden text-[#d3d3d3] bg-gradient-to-b from-[#1a1a1a] via-[#2a2a2a] to-[#1a1a1a]">
 
       {/* glow */}
-      <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-[#780000]/30 rounded-full blur-[120px]" />
-      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-[#780000]/20 rounded-full blur-[140px]" />
+      <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-[#d3d3d3]/10 rounded-full blur-[120px]" />
+      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-[#d3d3d3]/5 rounded-full blur-[140px]" />
 
       <div className="relative max-w-7xl mx-auto px-6 py-12">
 
         {/* TEXT */}
-        <div className="border-b border-white/10 pb-6 text-center">
-          <p className="text-[11px] sm:text-xs md:text-sm text-white/70 leading-relaxed">
+        <div className="border-b border-[#d3d3d3]/20 pb-6 text-center">
+          <p className="text-[11px] sm:text-xs md:text-sm text-[#d3d3d3]/80 leading-relaxed">
 
             <span className="block mb-2">
               Allied Timber VIN Reports. All Rights Reserved. {new Date().getFullYear()} © AutoRevealed. Use of this Website constitutes acceptance of{' '}
             </span>
 
-            <Link href="/terms" className="text-[#ccc] hover:text-red-400 transition">
-             <u> Terms & Conditions</u>
+            <Link href="/terms" className="text-[#d3d3d3] hover:text-white transition">
+              <u> Terms & Conditions</u>
             </Link>
             {' , '}
-            <Link href="/privacy" className="text-[#ccc] hover:text-red-400 transition">
-             <u> Privacy Policy</u>
+            <Link href="/privacy" className="text-[#d3d3d3] hover:text-white transition">
+              <u> Privacy Policy</u>
             </Link>
             {' , '}
-            <Link href="/refund-policy" className="text-[#ccc] hover:text-red-400 transition">
-             <u> Refund Policy</u>
+            <Link href="/refund-policy" className="text-[#d3d3d3] hover:text-white transition">
+              <u> Refund Policy</u>
             </Link>
 
             <span className="block mt-2">
               This site is owned and operated by Allied Timber - an approved NMVTIS data provider.
-              <span className="text-white/90"> Email: Info@autorevealed.com</span>
+              <span className="text-[#d3d3d3]"> Email: Info@AutoRevealed.com</span>
             </span>
 
           </p>
@@ -62,7 +62,7 @@ export default function Footer() {
 
         {/* PAYMENT */}
         <div className="flex justify-center mt-6">
-          <div className="flex items-center gap-6 bg-white/5 border border-white/10 px-6 py-3 rounded-2xl backdrop-blur-md">
+          <div className="flex items-center gap-6 bg-[#d3d3d3]/5 border border-[#d3d3d3]/20 px-6 py-3 rounded-2xl backdrop-blur-md">
 
             <img src="/paypal-icon.svg" className="h-6 opacity-80 hover:opacity-100 transition" />
             <img src="/master-card-icon.svg" className="h-6 opacity-80 hover:opacity-100 transition" />
@@ -74,7 +74,7 @@ export default function Footer() {
 
       </div>
 
-      <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-[#780000] to-transparent" />
+      <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-[#d3d3d3] to-transparent" />
     </footer>
   )
 }

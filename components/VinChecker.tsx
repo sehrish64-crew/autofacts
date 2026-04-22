@@ -44,20 +44,19 @@ export default function VinChecker() {
   return (
     <section
       ref={sectionRef}
-      className="relative py-16 md:py-20 px-4 bg-gradient-to-br from-[#780000]/10 via-white to-[#780000]/5 overflow-hidden"
+      className="relative py-16 md:py-20 px-4 bg-gradient-to-br from-[#b1a7a6]/10 via-white to-[#b1a7a6]/5 overflow-hidden"
     >
       <div className="max-w-6xl mx-auto">
 
         <div
-          className={`relative bg-gradient-to-br from-[#780000] via-[#8a0000] to-[#5a0000] rounded-3xl overflow-hidden shadow-2xl transform transition-all duration-1000 ${
-            isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
-          }`}
+          className={`relative bg-gradient-to-br from-[#b1a7a6] via-[#9f9695] to-[#7f7776] rounded-3xl overflow-hidden shadow-2xl transform transition-all duration-1000 ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
+            }`}
         >
 
           {/* Background glow */}
-          <div className="absolute inset-0 bg-gradient-to-tr from-[#780000]/40 via-transparent to-black/20"></div>
+          <div className="absolute inset-0 bg-gradient-to-tr from-[#b1a7a6]/40 via-transparent to-black/20"></div>
 
-          <div className="absolute top-0 right-0 w-96 h-96 bg-[#780000]/30 rounded-full blur-3xl animate-pulse"></div>
+          <div className="absolute top-0 right-0 w-96 h-96 bg-[#b1a7a6]/30 rounded-full blur-3xl animate-pulse"></div>
           <div className="absolute bottom-0 left-0 w-96 h-96 bg-black/20 rounded-full blur-3xl animate-pulse"></div>
 
           <div className="relative px-6 md:px-12 lg:px-16 py-12 md:py-16 grid lg:grid-cols-2 gap-8 items-center">
@@ -66,11 +65,10 @@ export default function VinChecker() {
             <div className="space-y-6 text-white">
 
               <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
-                AutoRevealed Vehicle Intelligence
-              </h2>
+                Instantly uncover a Vehicle full history with intelligent vehicle insights.              </h2>
 
               <p className="text-sm sm:text-base md:text-lg text-white/90">
-                Instantly uncover accident history, mileage records, ownership changes, and hidden issues before buying any car.
+                Instantly discover accident history, mileage records, ownership changes, and hidden issues before buying any vehicle.
               </p>
 
               <div className="flex items-center space-x-2 text-white/90">
@@ -104,22 +102,20 @@ export default function VinChecker() {
 
                   <button
                     onClick={() => setVehicleIdType('vin')}
-                    className={`px-3 py-1 rounded-full text-sm font-medium transition ${
-                      vehicleIdType === 'vin'
-                        ? 'bg-[#780000] text-white'
+                    className={`px-3 py-1 rounded-full text-sm font-medium transition ${vehicleIdType === 'vin'
+                        ? 'bg-[#b1a7a6] text-white'
                         : 'text-black'
-                    }`}
+                      }`}
                   >
                     By VIN
                   </button>
 
                   <button
                     onClick={() => setVehicleIdType('plate')}
-                    className={`px-3 py-1 rounded-full text-sm font-medium transition ${
-                      vehicleIdType === 'plate'
-                        ? 'bg-[#780000] text-white'
+                    className={`px-3 py-1 rounded-full text-sm font-medium transition ${vehicleIdType === 'plate'
+                        ? 'bg-[#b1a7a6] text-white'
                         : 'text-black'
-                    }`}
+                      }`}
                   >
                     Plate
                   </button>
@@ -147,13 +143,13 @@ export default function VinChecker() {
               {/* BUTTON */}
               <Button
                 onClick={() => setIsFormOpen(true)}
-                className="w-full mt-4 bg-[#780000] hover:bg-[#5a0000] text-white font-bold py-3"
+                className="w-full mt-4 bg-[#b1a7a6] hover:bg-[#9f9695] text-white font-bold py-3"
               >
-                Get Free Report
+                Get Report
               </Button>
 
               <p className="text-xs text-gray-500 mt-3 text-center">
-                Powered by AutoRevealed Data Engine
+                Powered by AutoFactsCheck Data Engine
               </p>
 
             </div>

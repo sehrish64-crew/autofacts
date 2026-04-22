@@ -9,7 +9,7 @@ const http = require('http');
 
 // Test configuration
 const BASE_URL = 'http://localhost:3000';
-const TEST_ADMIN_EMAIL = 'admin@autofactscheck.com';
+const TEST_ADMIN_EMAIL = 'admin@AutoRevealed.com';
 const TEST_ADMIN_PASS = 'Admin123@Secure';
 
 let authToken = null;

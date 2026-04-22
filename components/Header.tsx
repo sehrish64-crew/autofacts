@@ -7,6 +7,8 @@ import { Input } from '@/components/ui/input'
 import { useCountry, countries } from '@/contexts/CountryContext'
 import { useTranslations } from '@/lib/translations'
 
+const PRIMARY = "#b1a7a6"
+
 export default function Header() {
   const { selectedCountry, setSelectedCountry } = useCountry()
   const { t } = useTranslations()
@@ -25,14 +27,14 @@ export default function Header() {
   }
 
   const navLink =
-    "relative text-gray-700 hover:text-[#780000] transition-all font-semibold group"
+    `relative text-gray-700 hover:text-[${PRIMARY}] transition-all font-semibold group`
 
   const activeLine =
-    "absolute left-0 -bottom-1 w-0 h-[2px] bg-[#780000] group-hover:w-full transition-all duration-300"
+    `absolute left-0 -bottom-1 w-0 h-[2px] bg-[${PRIMARY}] group-hover:w-full transition-all duration-300`
 
   return (
     <>
-      <header className="sticky top-0 z-[40] bg-white/90 backdrop-blur-md border-b border-gray-200 shadow-sm">
+      <header className="sticky top-0 z-[40] bg-white/90 backdrop-blur-md border-b border-[#d3d3d3] shadow-sm">
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
 
@@ -67,10 +69,9 @@ export default function Header() {
             {/* RIGHT SIDE */}
             <div className="flex items-center gap-3">
 
-              {/* COUNTRY */}
               <button
                 onClick={() => setIsCountryDropdownOpen(!isCountryDropdownOpen)}
-                className="hidden md:flex items-center gap-2 px-3 py-2 rounded-full border border-gray-200 hover:border-[#780000] hover:shadow-sm transition-all"
+                className="hidden md:flex items-center gap-2 px-3 py-2 rounded-full border border-[#d3d3d3] hover:border-[#b1a7a6] hover:shadow-sm transition-all"
               >
                 <img
                   src={`https://flagcdn.com/w40/${selectedCountry?.countryCode}.png`}
@@ -82,10 +83,9 @@ export default function Header() {
                 </span>
               </button>
 
-              {/* MOBILE MENU */}
               <button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                className="md:hidden p-2 rounded-lg hover:bg-gray-100 transition"
+                className="md:hidden p-2 rounded-lg hover:bg-[#d3d3d3] transition"
               >
                 {isMobileMenuOpen ? (
                   <X className="w-6 h-6 text-gray-700" />
@@ -97,8 +97,7 @@ export default function Header() {
           </div>
         </div>
 
-        {/* BOTTOM BORDER ACCENT */}
-        <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-[#780000] to-transparent"></div>
+        <div className={`h-[2px] w-full bg-gradient-to-r from-transparent via-[${PRIMARY}] to-transparent`} />
       </header>
 
       {/* MOBILE MENU */}
@@ -112,15 +111,15 @@ export default function Header() {
           </div>
 
           <div className="space-y-4 text-lg font-semibold">
-            <Link href="/" className="block hover:text-[#780000]">Home</Link>
-            <Link href="/pricing" className="block hover:text-[#780000]">Pricing</Link>
-            <Link href="/contact-us" className="block hover:text-[#780000]">Contact</Link>
-            <Link href="/about-us" className="block hover:text-[#780000]">About</Link>
+            <Link href="/" className="block hover:text-[#b1a7a6]">Home</Link>
+            <Link href="/pricing" className="block hover:text-[#b1a7a6]">Pricing</Link>
+            <Link href="/contact-us" className="block hover:text-[#b1a7a6]">Contact</Link>
+            <Link href="/about-us" className="block hover:text-[#b1a7a6]">About</Link>
           </div>
         </div>
       )}
 
-      {/* COUNTRY DROPDOWN (unchanged logic, styling improved minimal idea) */}
+      {/* COUNTRY DROPDOWN */}
       {isCountryDropdownOpen && (
         <div className="fixed inset-0 z-[70] bg-black/40">
           <div className="bg-white max-w-3xl mx-auto mt-10 p-6 rounded-2xl shadow-xl max-h-[80vh] flex flex-col">
@@ -136,7 +135,7 @@ export default function Header() {
                 <button
                   key={country.code}
                   onClick={() => handleCountrySelect(country)}
-                  className="flex items-center gap-2 p-3 rounded-lg border hover:border-[#780000] hover:bg-red-50 transition"
+                  className="flex items-center gap-2 p-3 rounded-lg border border-[#d3d3d3] hover:border-[#b1a7a6] hover:bg-[#b1a7a6]/10 transition"
                 >
                   <img
                     src={`https://flagcdn.com/w80/${country.countryCode}.png`}
@@ -149,7 +148,7 @@ export default function Header() {
 
             <button
               onClick={() => setIsCountryDropdownOpen(false)}
-              className="mt-5 text-sm text-gray-500 hover:text-[#780000]"
+              className="mt-5 text-sm text-gray-500 hover:text-[#b1a7a6]"
             >
               Close
             </button>

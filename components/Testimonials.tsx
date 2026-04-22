@@ -63,7 +63,7 @@ export default function Testimonials() {
       {[1, 2, 3, 4, 5].map((star) => (
         <Star
           key={star}
-          className={`w-5 h-5 ${star <= rating ? 'fill-[#780000] text-[#780000]' : 'text-gray-300'
+          className={`w-5 h-5 ${star <= rating ? 'fill-[#b1a7a6] text-[#b1a7a6]' : 'text-gray-300'
             }`}
         />
       ))}
@@ -75,17 +75,18 @@ export default function Testimonials() {
   return (
     <section
       ref={sectionRef}
-      className="relative py-20 md:py-28 bg-gradient-to-br from-[#780000]/10 via-white to-[#780000]/20 overflow-hidden"
+      className="relative py-20 md:py-28 bg-gradient-to-br from-[#b1a7a6]/10 via-white to-[#b1a7a6]/20 overflow-hidden"
     >
-      <div className="absolute top-10 left-10 w-72 h-72 bg-[#780000] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
-      <div className="absolute top-10 right-10 w-72 h-72 bg-[#780000] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
-      <div className="absolute bottom-10 left-1/2 w-72 h-72 bg-[#780000] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
+      <div className="absolute top-10 left-10 w-72 h-72 bg-[#b1a7a6] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+      <div className="absolute top-10 right-10 w-72 h-72 bg-[#9f9695] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+      <div className="absolute bottom-10 left-1/2 w-72 h-72 bg-[#8f8685] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* HEADER */}
-        <div className={`text-center mb-12 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+        <div className={`text-center mb-12 transition-all duration-1000 ${
+          isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+        }`}>
           <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-4">
             {t('testimonials_title')}
           </h2>
@@ -93,14 +94,15 @@ export default function Testimonials() {
             {t('testimonials_subtitle')}
           </p>
 
-          <Button className="bg-[#780000] hover:bg-red-900 text-white px-8 py-6 text-lg">
+          <Button className="bg-[#b1a7a6] hover:bg-[#9f9695] text-white px-8 py-6 text-lg">
             {t('testimonials_add_review')}
           </Button>
         </div>
 
         {/* VIDEO SECTION */}
-        <div className={`relative h-80 rounded-3xl overflow-hidden mb-16 shadow-2xl transition-all duration-1000 ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
-          }`}>
+        <div className={`relative h-80 rounded-3xl overflow-hidden mb-16 shadow-2xl transition-all duration-1000 ${
+          isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
+        }`}>
 
           <video
             src="/accidental.mp4"
@@ -110,8 +112,8 @@ export default function Testimonials() {
             className="w-full h-full object-cover"
           />
 
-          {/* LIGHTER GRADIENT (FIXED) */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#780000]/60 via-[#780000]/30 to-transparent flex items-center">
+          {/* GRADIENT */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#b1a7a6]/60 via-[#9f9695]/30 to-transparent flex items-center">
 
             <div className="max-w-xl px-12">
 
@@ -127,14 +129,14 @@ export default function Testimonials() {
 
                 <div className="flex -space-x-3">
                   {[1, 2, 3, 4].map((i) => (
-                    <div key={i} className="w-12 h-12 rounded-full bg-[#780000] border-4 border-white flex items-center justify-center">
+                    <div key={i} className="w-12 h-12 rounded-full bg-[#b1a7a6] border-4 border-white flex items-center justify-center">
                       <User className="w-6 h-6 text-white" />
                     </div>
                   ))}
                 </div>
 
                 <div className="text-white">
-                  <p className="text-2xl font-bold">5M+</p>
+                  <p className="text-2xl font-bold">AutoRevealed</p>
                   <p className="text-sm opacity-80">
                     {t('testimonials_reports_generated')}
                   </p>
@@ -151,7 +153,7 @@ export default function Testimonials() {
         {/* REVIEWS */}
         {isLoading ? (
           <div className="text-center py-12">
-            <div className="w-12 h-12 border-4 border-[#780000] border-t-transparent rounded-full animate-spin mx-auto"></div>
+            <div className="w-12 h-12 border-4 border-[#b1a7a6] border-t-transparent rounded-full animate-spin mx-auto"></div>
           </div>
         ) : (
           <div className="grid md:grid-cols-3 gap-8">
@@ -159,14 +161,14 @@ export default function Testimonials() {
             {visibleReviews.map((review) => (
               <div key={review.id} className="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition">
 
-                <Quote className="w-10 h-10 text-[#780000]" />
+                <Quote className="w-10 h-10 text-[#b1a7a6]" />
 
                 {renderStars(review.rating)}
 
                 <p className="text-gray-700 mb-6">{review.comment}</p>
 
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-full bg-[#780000] flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-full bg-[#b1a7a6] flex items-center justify-center">
                     <User className="text-white w-6 h-6" />
                   </div>
 

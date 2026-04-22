@@ -3,8 +3,8 @@ export function getOrganizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'AutoRevealed',
-    url: 'https://autorevealed.com',
-    logo: 'https://autorevealed.com/favicon.ico',
+    url: 'https://AutoRevealed.com',
+    logo: 'https://AutoRevealed.com/favicon.ico',
     description: "Trust data, not words. Check any car's history in seconds",
     sameAs: [],
     contactPoint: {
@@ -21,8 +21,8 @@ export function getLocalBusinessSchema() {
     '@type': 'LocalBusiness',
     name: 'AutoRevealed',
     description: "Trust data, not words. Check any car's history in seconds",
-    image: 'https://autorevealed.com/favicon.ico',
-    url: 'https://autorevealed.com',
+    image: 'https://AutoRevealed.com/favicon.ico',
+    url: 'https://AutoRevealed.com',
     priceRange: '$$',
     areaServed: {
       '@type': 'Country',
@@ -78,7 +78,7 @@ export function getArticleSchema(article: {
     '@type': 'Article',
     headline: article.title,
     description: article.description,
-    image: article.image || 'https://autorevealed.com/favicon.ico',
+    image: article.image || 'https://AutoRevealed.com/favicon.ico',
     datePublished: article.datePublished || new Date().toISOString(),
     author: {
       '@type': 'Organization',

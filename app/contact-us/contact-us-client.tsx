@@ -9,18 +9,20 @@ import { Button } from '@/components/ui/button'
 import { useTranslations } from '@/lib/translations'
 import { parseJsonSafe } from '@/lib/utils'
 
+const PRIMARY = "#b1a7a6"
+
 const contactInfo = [
   {
     icon: Mail,
     title: 'Email',
-    details: ['info@AutoRevealed.com'],
-    gradient: 'from-[#780000] to-red-900'
+    details: ['info@AutoFactsCheck.com'],
+    gradient: `from-[${PRIMARY}] to-gray-900`
   },
   {
     icon: MapPin,
     title: 'Office',
     details: ['Office No 025-026 Naklath 286'],
-    gradient: 'from-[#780000] to-black'
+    gradient: `from-[${PRIMARY}] to-black`
   }
 ]
 
@@ -74,23 +76,22 @@ export default function ContactUsClient() {
   return (
     <div className="relative overflow-hidden bg-white">
 
-      {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#780000]/10 via-white to-[#780000]/5"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-[#b1a7a6]/10 via-white to-[#b1a7a6]/5"></div>
 
-      <div className="absolute -top-20 left-10 w-96 h-96 bg-[#780000]/20 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-0 right-10 w-96 h-96 bg-red-200/40 rounded-full blur-3xl"></div>
+      <div className="absolute -top-20 left-10 w-96 h-96 bg-[#b1a7a6]/20 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-0 right-10 w-96 h-96 bg-gray-300/40 rounded-full blur-3xl"></div>
 
       <div ref={heroRef} className="relative container mx-auto px-4 py-16">
 
         {/* HEADER */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-2 px-5 py-2 bg-[#780000]/10 border border-[#780000]/20 rounded-full text-[#780000] font-semibold">
+          <div className="inline-flex items-center gap-2 px-5 py-2 bg-[#b1a7a6]/10 border border-[#b1a7a6]/20 rounded-full text-[#b1a7a6] font-semibold">
             <MessageCircle size={16} />
             Get in Touch
           </div>
 
           <h1 className="text-4xl md:text-6xl font-extrabold mt-6 text-gray-900">
-            Contact <span className="text-[#780000]">AutoRevealed</span>
+            Contact <span className="text-[#b1a7a6]">AutoFactsCheck</span>
           </h1>
 
           <p className="text-gray-600 mt-4 text-lg">
@@ -123,7 +124,7 @@ export default function ContactUsClient() {
         {/* FORM */}
         <div className="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl border border-gray-100 overflow-hidden">
 
-          <div className="bg-gradient-to-r from-[#780000] to-black text-white p-6 md:p-10">
+          <div className="bg-gradient-to-r from-[#b1a7a6] to-black text-white p-6 md:p-10">
             <h2 className="text-2xl md:text-3xl font-bold">
               Send us a message
             </h2>
@@ -139,7 +140,7 @@ export default function ContactUsClient() {
                 placeholder="Your Name"
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                className="focus:ring-[#780000]"
+                className="focus:ring-[#b1a7a6]"
               />
 
               <Input
@@ -173,7 +174,7 @@ export default function ContactUsClient() {
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-[#780000] hover:bg-black text-white py-3 rounded-xl text-lg font-semibold transition-all"
+              className="w-full bg-[#b1a7a6] hover:bg-gray-700 text-white py-3 rounded-xl text-lg font-semibold transition-all"
             >
               <Send className="mr-2" size={18} />
               {isSubmitting ? 'Sending...' : 'Send Message'}

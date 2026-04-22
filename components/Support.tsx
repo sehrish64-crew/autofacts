@@ -15,26 +15,26 @@ const supportStats = [
   {
     icon: Megaphone,
     value: '97%',
-    label: 'satisfaction rate',
-    color: 'from-[#780000] to-[#580000]',   // 🔴 changed
-    iconColor: 'text-[#780000]',           // 🔴 changed
-    bgColor: 'bg-[#f3e6e6]',               // 🔴 light red bg
+    label: 'Customer satisfaction rate',
+    color: 'from-[#b1a7a6] to-[#8f8685]',
+    iconColor: 'text-[#b1a7a6]',
+    bgColor: 'bg-[#f3f0f0]',
   },
   {
     icon: Clock,
     value: '24/7',
-    label: 'always available',
-    color: 'from-[#780000] to-[#3a0000]',  // 🔴 changed
-    iconColor: 'text-[#780000]',
-    bgColor: 'bg-[#f3e6e6]',
+    label: 'Support availability',
+    color: 'from-[#b1a7a6] to-[#7f7776]',
+    iconColor: 'text-[#b1a7a6]',
+    bgColor: 'bg-[#f3f0f0]',
   },
   {
     icon: Mail,
     value: '12-24h',
-    label: 'avg. response time',
-    color: 'from-[#780000] to-[#8b0000]',  // 🔴 changed
-    iconColor: 'text-[#780000]',
-    bgColor: 'bg-[#f3e6e6]',
+    label: 'Average response time',
+    color: 'from-[#b1a7a6] to-[#9a9291]',
+    iconColor: 'text-[#b1a7a6]',
+    bgColor: 'bg-[#f3f0f0]',
   },
 ]
 
@@ -68,15 +68,14 @@ export default function Support() {
   return (
     <section
       ref={sectionRef}
-      className="relative py-20 md:py-28 bg-gradient-to-b from-[#fff5f5] to-[#ffecec] overflow-hidden"
+      className="relative py-20 md:py-28 bg-gradient-to-b from-[#f5f3f3] to-[#eceaea] overflow-hidden"
     >
-      {/* 🔴 blobs color change only */}
-      <div className="absolute top-20 left-20 w-64 h-64 bg-[#780000]/20 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
-      <div className="absolute bottom-20 right-20 w-64 h-64 bg-[#580000]/20 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
+      <div className="absolute top-20 left-20 w-64 h-64 bg-[#b1a7a6]/20 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+      <div className="absolute bottom-20 right-20 w-64 h-64 bg-[#8f8685]/20 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* avatars unchanged */}
+        {/* avatars */}
         <div className="flex items-center -space-x-3 justify-center mb-10">
           {avatarImages.map((image, index) => (
             <img
@@ -87,11 +86,11 @@ export default function Support() {
           ))}
         </div>
 
-        {/* heading unchanged */}
+        {/* heading */}
         <h2 className="text-4xl font-bold text-gray-900 text-center">
           Got questions?
           <br />
-          <span className="text-[#780000]">
+          <span className="text-[#b1a7a6]">
             We’re here to help 24/7
           </span>
         </h2>
@@ -100,7 +99,7 @@ export default function Support() {
         <div className="hidden md:grid grid-cols-3 gap-6 mt-10">
           {supportStats.map((stat, index) => (
             <div key={index} className="bg-white rounded-2xl p-8 shadow-lg">
-              
+
               <div className={`text-4xl font-bold bg-gradient-to-r ${stat.color} bg-clip-text text-transparent`}>
                 {stat.value}
               </div>
@@ -111,6 +110,7 @@ export default function Support() {
             </div>
           ))}
         </div>
+
       </div>
     </section>
   )
