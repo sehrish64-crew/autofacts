@@ -1,0 +1,166 @@
+{
+  "nav_home": "Home",
+  "nav_pricing": "Pricing",
+  "nav_contact": "Contact Us",
+  "nav_about": "About Us",
+  "select_country": "Select country",
+  "search_placeholder": "Type to search",
+
+  "banner_get_report": "Get Report",
+  "banner_no_vin": "I don't have a VIN",
+  "banner_input_placeholder": "Enter VIN",
+  "banner_title": "Make smarter decisions with real data check any car’s history instantly",
+  "banner_subtitle": "Buying a used car? We scan 900+ global databases to uncover hidden issues and help you buy with confidence.",
+
+  "vin_get_report": "Get Report",
+  "vin_no_vin_alert": "Please enter a VIN to continue",
+  "vin_placeholder": "1VWBN7A35CCXXXXXX",
+
+  "form_title": "Get Your Report",
+  "form_cancel": "Cancel",
+  "form_continue": "Continue to Payment",
+  "form_cod": "Cash on Delivery",
+  "payment_complete": "Complete Your Payment",
+
+  "banner_we_check": "We check:",
+  "banner_checks_damage": "Damage",
+  "banner_checks_market_value": "Market value",
+  "banner_checks_mileage": "Mileage rollbacks",
+  "banner_checks_more": "and more...",
+  "banner_checks_specs": "Specs & equipment",
+  "banner_checks_title_check": "Title check",
+  "banner_checks_safety_ratings": "Safety ratings",
+  "banner_checks_natural_disaster": "Natural disaster exposure",
+  "banner_report_title": "Comprehensive Vehicle Report",
+  "banner_report_subtitle": "Complete vehicle history in seconds",
+
+  "features_title": "We reveal what sellers don’t",
+  "features_subtitle": "AutoFactsCheck scans billions of verified records to reduce your risk when buying a used car — in under 60 seconds.",
+
+  "feature_spot_damage_title": "Detect damage & write-offs",
+  "feature_spot_damage_desc": "Check over 300 million records to identify past damage, accident history, and estimated repair costs when available.",
+
+  "feature_verify_mileage_title": "Verify real mileage",
+  "feature_verify_mileage_desc": "Confirm accurate mileage using trusted data from 900+ sources across 35+ countries.",
+
+  "feature_specs_title": "Know the car inside & out",
+  "feature_specs_desc": "Get full specifications, original equipment, and factory features — from engine details to safety systems.",
+
+  "feature_value_title": "Understand true market value",
+  "feature_value_desc": "Compare prices with similar vehicles in your area so you don’t overpay or miss a great deal.",
+
+  "feature_avoid_hidden_title": "Avoid risky vehicles",
+  "feature_avoid_hidden_desc": "Identify write-offs, salvage titles, and vehicles with serious past damage before you buy.",
+
+  "feature_safety_title": "Check safety ratings",
+  "feature_safety_desc": "Access crash-test ratings from trusted agencies to ensure the vehicle meets safety standards.",
+
+  "feature_disasters_title": "Detect disaster exposure",
+  "feature_disasters_desc": "Find out if the car was affected by floods, storms, or other natural events — even if damage isn’t visible.",
+
+  "why_title": "Why smart buyers choose AutoFactsCheck",
+  "why_subtitle": "Make confident decisions with full transparency into a vehicle’s history, value, and risks.",
+
+  "why_section1_title": "Avoid costly surprises",
+  "why_section1_desc": "Uncover hidden damage, mileage fraud, and serious issues before buying — saving you from expensive mistakes.",
+
+  "why_section2_title": "Save time and effort",
+  "why_section2_desc": "Quickly filter out bad options and focus only on vehicles that meet your expectations.",
+
+  "why_section3_title": "Negotiate with confidence",
+  "why_section3_desc": "Use real data to strengthen your position and get the best possible deal.",
+
+  "pricing_simple_title": "Simple, Transparent Pricing",
+  "pricing_choose_plan": "Choose Your Plan",
+  "pricing_subtitle": "Get instant access to detailed vehicle reports. No hidden fees. Cancel anytime.",
+  "pricing_protect_title": "Protect Your Investment",
+  "pricing_protect_desc": "Access comprehensive vehicle history before you buy",
+  "pricing_need_custom": "Need a custom plan?",
+  "pricing_contact_cta": "Contact our sales team →",
+
+  "trust_secure_title": "Secure Payment",
+  "trust_secure_desc": "SSL encrypted checkout",
+  "trust_money_title": "Money Back",
+  "trust_money_desc": "30-day guarantee",
+  "trust_instant_title": "Instant Access",
+  "trust_instant_desc": "Reports in seconds",
+
+  "contact_get_in_touch": "Get in Touch",
+  "contact_title": "Contact Us",
+  "contact_subtitle": "Have questions about your report, order, or anything else? We're here to help.",
+  "contact_quick_response": "Quick Response Time",
+  "contact_response_time": "We typically respond within 24 hours",
+  "contact_help_title": "We're Here to Help",
+  "contact_help_subtitle": "Our team is ready to assist you with any questions",
+  "contact_placeholder_name": "Full Name",
+  "contact_send": "Send Message",
+  "contact_sending": "Sending...",
+  "contact_send_error": "Failed to send message. Please try again.",
+
+  "admin_panel": "Admin Panel",
+  "admin_dashboard": "Dashboard",
+  "admin_orders": "Orders",
+  "admin_reviews": "Reviews",
+  "admin_settings": "Settings",
+  "admin_logout": "Logout",
+  "admin_panel_orders_title": "Admin Panel - Orders",
+  "admin_order_number": "Order Number",
+  "admin_date_received": "Date Received",
+  "admin_customer": "Customer",
+  "admin_package": "Package",
+  "admin_amount": "Amount",
+  "admin_status": "Status",
+
+  "status_processing": "Processing",
+  "status_pending": "Pending",
+  "status_complete": "Complete",
+  "status_refunded": "Refunded",
+  "status_cancel": "Cancel",
+
+  "email_new_order": "New Order Received",
+  "email_order_number": "Order Number",
+  "email_customer": "Customer",
+  "email_package": "Package",
+  "email_amount": "Amount",
+  "email_order_confirmed": "Order Confirmed",
+  "email_product": "Product",
+  "email_amount_paid": "Amount Paid",
+  "email_contact_submission": "Contact Form Submission",
+  "email_name": "Name",
+  "email_email": "Email",
+  "email_subject": "Subject",
+
+  "email_review_submitted": "New Review Submitted",
+  "email_rating": "Rating",
+  "email_comment": "Comment",
+  "email_submitted_at": "Submitted at",
+
+  "email_new_order_subject": "New Order Received",
+  "email_order_confirmed_subject": "Order Confirmation",
+  "email_contact_subject": "Contact Form Submission",
+  "email_review_subject": "New Review",
+
+  "testimonials_title": "Trusted by real car buyers",
+  "testimonials_subtitle": "See how AutoFactsCheck helps people make smarter and safer vehicle decisions.",
+  "testimonials_add_review": "Write a Review",
+  "testimonials_trusted_title": "Trusted by users worldwide",
+  "testimonials_trusted_subtitle": "Join thousands of satisfied customers making confident car buying decisions",
+  "testimonials_reports_generated": "Vehicle Reports Generated",
+  "testimonials_verified_review": "Verified Review",
+  "testimonials_no_reviews": "No reviews yet. Be the first to share your experience!",
+
+  "stats_title": "Driving smarter decisions with data",
+  "stats_subtitle": "In 2024, we've helped millions of buyers navigate the used car market with confidence.",
+  "stats_vehicles_checked": "Vehicles Checked",
+  "stats_clocked_found": "Clocked Vehicles Found",
+  "stats_damaged_detected": "Damaged Vehicles Detected",
+
+  "review_write_title": "Write a Review",
+
+  "footer_privacy": "Privacy",
+  "footer_terms": "Terms & Conditions",
+  "footer_security": "Security",
+  "footer_refund": "Refund Policy",
+
+  "copyright": "© {{year}} AutoFactsCheck. All rights reserved."
+}
