@@ -3,14 +3,14 @@ import { Metadata } from 'next';
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Health Check - AutoRevealed',
+  title: 'Health Check - AutoFactsCheck',
   robots: 'noindex',
 };
 
 export default function HealthPage() {
   return (
     <div style={{ padding: '40px', fontFamily: 'monospace', backgroundColor: '#f5f5f5', minHeight: '100vh' }}>
-      <h1>🏥 AutoRevealedHealth Check</h1>
+      <h1>🏥 AutoFactsCheckHealth Check</h1>
       
       <div style={{ marginTop: '20px', backgroundColor: 'white', padding: '20px', borderRadius: '5px' }}>
         <h2>✅ Site Status</h2>
@@ -47,9 +47,9 @@ Database: Configured (check /api/test-db)`}
         <h2>⚠️ For ScamAdvisor</h2>
         <p>If ScamAdvisor still cannot analyze the site:</p>
         <ol>
-          <li>Make sure <strong>robots.txt</strong> is accessible: https://AutoRevealed.com/robots.txt</li>
-          <li>Check <strong>sitemap.xml</strong> is valid: https://AutoRevealed.com/sitemap.xml</li>
-          <li>Ensure main page loads without errors: https://AutoRevealed.com/</li>
+          <li>Make sure <strong>robots.txt</strong> is accessible: https://AutoFactsCheck.com/robots.txt</li>
+          <li>Check <strong>sitemap.xml</strong> is valid: https://AutoFactsCheck.com/sitemap.xml</li>
+          <li>Ensure main page loads without errors: https://AutoFactsCheck.com/</li>
           <li>Check that <strong>/api</strong> endpoints are working</li>
           <li>Wait 24-48 hours and resubmit to ScamAdvisor</li>
         </ol>

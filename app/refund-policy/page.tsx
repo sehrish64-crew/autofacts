@@ -2,12 +2,12 @@ import type { Metadata } from 'next'
 import RefundPolicyPageClient from './refund-policy-client'
 
 export const metadata: Metadata = {
-  title: 'Refund Policy - AutoRevealed',
-  description: 'Learn about AutoRevealedrefund policy and how to request a refund for your vehicle history report.',
+  title: 'Refund Policy - AutoFactsCheck',
+  description: 'Learn about AutoFactsCheckrefund policy and how to request a refund for your vehicle history report.',
   openGraph: {
-    title: 'Refund Policy - AutoRevealed',
+    title: 'Refund Policy - AutoFactsCheck',
     description: 'Our customer-friendly refund policy details.',
-    url: 'https://AutoRevealed.com/refund-policy',
+    url: 'https://AutoFactsCheck.com/refund-policy',
     type: 'website',
   },
 }

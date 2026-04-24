@@ -136,7 +136,7 @@ export default function Testimonials() {
                 </div>
 
                 <div className="text-white">
-                  <p className="text-2xl font-bold">AutoRevealed</p>
+                  <p className="text-2xl font-bold">AutoFactsCheck</p>
                   <p className="text-sm opacity-80">
                     {t('testimonials_reports_generated')}
                   </p>

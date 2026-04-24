@@ -1,5 +1,5 @@
 import Banner from '@/components/Banner'
-import WhyAutoRevealed from '@/components/WhyAutoRevealed'
+import WhyAutoFactsCheck from '@/components/WhyAutoRevealed'
 import FeaturesGrid from '@/components/FeaturesGrid'
 import HowItWorks from '@/components/HowItWorks'
 import Testimonials from '@/components/Testimonials'
@@ -15,7 +15,7 @@ export default function Home() {
       <Testimonials />
       <VinChecker />
       <Support />
-      <WhyAutoRevealed />
+      <WhyAutoFactsCheck />
     </>
   );
 }

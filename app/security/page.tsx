@@ -2,12 +2,12 @@ import type { Metadata } from 'next'
 import SecurityPageClient from './security-client'
 
 export const metadata: Metadata = {
-  title: 'Security - AutoRevealed',
-  description: 'Learn about AutoRevealedsecurity measures protecting your vehicle history data with industry-leading encryption and privacy standards.',
+  title: 'Security - AutoFactsCheck',
+  description: 'Learn about AutoFactsChecksecurity measures protecting your vehicle history data with industry-leading encryption and privacy standards.',
   openGraph: {
-    title: 'Security - AutoRevealed',
+    title: 'Security - AutoFactsCheck',
     description: 'Our commitment to data security and privacy.',
-    url: 'https://AutoRevealed.com/security',
+    url: 'https://AutoFactsCheck.com/security',
     type: 'website',
   },
 }

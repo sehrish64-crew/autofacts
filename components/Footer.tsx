@@ -37,7 +37,7 @@ export default function Footer() {
           <p className="text-[11px] sm:text-xs md:text-sm text-[#d3d3d3]/80 leading-relaxed">
 
             <span className="block mb-2">
-              Allied Timber VIN Reports. All Rights Reserved. {new Date().getFullYear()} © AutoRevealed. Use of this Website constitutes acceptance of{' '}
+              Vehicle History Report VIN Reports. All Rights Reserved. {new Date().getFullYear()} © AutoFactsCheck. Use of this Website constitutes acceptance of{' '}
             </span>
 
             <Link href="/terms" className="text-[#d3d3d3] hover:text-white transition">
@@ -53,8 +53,8 @@ export default function Footer() {
             </Link>
 
             <span className="block mt-2">
-              This site is owned and operated by Allied Timber - an approved NMVTIS data provider.
-              <span className="text-[#d3d3d3]"> Email: Info@AutoRevealed.com</span>
+              This site is owned and operated by Vehicle History Report - an approved NMVTIS data provider.
+              <span className="text-[#d3d3d3]"> Email: Info@AutoFactsCheck.com</span>
             </span>
 
           </p>
