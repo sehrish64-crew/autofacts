@@ -58,7 +58,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     title: `AutoFactsCheck- ${tmap['banner_title'] || "Check any car's history"}`,
-    keywords: ['car history', 'vehicle report', 'VIN check', 'used car', 'vehicle history check', 'car background check'],
+    keywords: ['transportation', 'logistics', 'quick transport', 'shipping', 'Quick Transportation LLC', 'delivery services'],
     authors: [{ name: 'AutoFactsCheck' }],
     creator: 'AutoFactsCheck',
     icons: {
@@ -80,7 +80,7 @@ export async function generateMetadata(): Promise<Metadata> {
     twitter: {
       card: 'summary_large_image',
       title: `AutoFactsCheck - ${tmap['banner_title'] || "Check any car's history"}`,
-      description: tmap['banner_subtitle'] || "VIN Check Can Save You Thousands — Get a Full Vehicle History Report",
+      description: tmap['banner_subtitle'] || "Transportation Logistics - Quick Transportation LLC Services",
       images: [
         { url: 'https://AutoFactsCheck.com/banner-hero.png' },
       ],

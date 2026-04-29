@@ -3,7 +3,7 @@ import RefundPolicyPageClient from './refund-policy-client'
 
 export const metadata: Metadata = {
   title: 'Refund Policy - AutoFactsCheck',
-  description: 'Learn about AutoFactsCheckrefund policy and how to request a refund for your vehicle history report.',
+  description: 'Learn about AutoFactsCheck refund policy and how to request a refund for your Quick Transportation LLC services.',
   openGraph: {
     title: 'Refund Policy - AutoFactsCheck',
     description: 'Our customer-friendly refund policy details.',

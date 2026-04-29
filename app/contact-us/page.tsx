@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'Get in touch with AutoFactsCheck for any inquiries, support, or sales questions. Available 24/7 to help you.',
   openGraph: {
     title: 'Contact AutoFactsCheck',
-    description: 'Reach out to our customer support team for assistance with vehicle history reports.',
+    description: 'Reach out to our customer support team for assistance with Quick Transportation LLC services.',
     url: 'https://AutoFactsCheck.com/contact-us',
     type: 'website',
   },

@@ -2,14 +2,14 @@ import { Metadata } from 'next'
 import AboutUsClient from './about-us-client'
 
 export const metadata: Metadata = {
-  title: 'About AutoFactsCheck - Vehicle History Transparency',
+  title: 'About Quick Transportation LLC - Reliable Vehicle Transport Services',
   description:
-    'Learn how AutoFactsCheck is driving transparency in the automotive industry with blockchain-powered vehicle history reports from 900+ global databases.',
+    'Learn about Quick Transportation LLC, a trusted vehicle transport company with years of experience providing safe, reliable, and timely car shipping services nationwide.',
   openGraph: {
-    title: 'About AutoFactsCheck - Vehicle History Transparency',
+    title: 'About Quick Transportation LLC - Reliable Vehicle Transport Services',
     description:
-      'Learn how AutoFactsCheck is driving transparency in the automotive industry with blockchain-powered vehicle history reports from 900+ global databases.',
-    url: 'https://AutoFactsCheck.com/about-us',
+      'Learn about Quick Transportation LLC, a trusted vehicle transport company with years of experience providing safe, reliable, and timely car shipping services nationwide.',
+    url: 'https://quicktransportation.com/about-us',
     type: 'website',
   },
 }

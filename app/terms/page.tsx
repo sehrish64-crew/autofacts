@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: 'Read the terms and conditions for using AutoFactsCheckservices. Understand your rights and responsibilities.',
   openGraph: {
     title: 'Terms and Conditions - AutoFactsCheck',
-    description: 'Our terms explain the rules for using AutoFactsCheck vehicle history reports.',
+    description: 'Our terms explain the rules for using AutoFactsCheck Quick Transportation LLC services.',
     url: 'https://AutoFactsCheck.com/terms',
     type: 'website',
   },

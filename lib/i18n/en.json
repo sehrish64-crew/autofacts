@@ -32,7 +32,7 @@
   "banner_checks_safety_ratings": "Safety ratings",
   "banner_checks_natural_disaster": "Natural disaster exposure",
   "banner_report_title": "Comprehensive Vehicle Report",
-  "banner_report_subtitle": "Complete vehicle history in seconds",
+  "banner_report_subtitle": "Complete transportation solutions in seconds",
 
   "features_title": "We reveal what sellers don’t",
   "features_subtitle": "AutoFactsCheck scans billions of verified records to reduce your risk when buying a used car — in under 60 seconds.",
@@ -59,7 +59,7 @@
   "feature_disasters_desc": "Find out if the car was affected by floods, storms, or other natural events — even if damage isn’t visible.",
 
   "why_title": "Why smart buyers choose AutoFactsCheck",
-  "why_subtitle": "Make confident decisions with full transparency into a vehicle’s history, value, and risks.",
+  "why_subtitle": "Make confident decisions with full transparency value and risks.",
 
   "why_section1_title": "Avoid costly surprises",
   "why_section1_desc": "Uncover hidden damage, mileage fraud, and serious issues before buying — saving you from expensive mistakes.",
@@ -74,7 +74,7 @@
   "pricing_choose_plan": "Choose Your Plan",
   "pricing_subtitle": "Get instant access to detailed vehicle reports. No hidden fees. Cancel anytime.",
   "pricing_protect_title": "Protect Your Investment",
-  "pricing_protect_desc": "Access comprehensive vehicle history before you buy",
+  "pricing_protect_desc": "Access comprehensive Quick Transportation LLC services",
   "pricing_need_custom": "Need a custom plan?",
   "pricing_contact_cta": "Contact our sales team →",
 
@@ -140,28 +140,7 @@
   "email_contact_subject": "Contact Form Submission",
   "email_review_subject": "New Review",
 
-  "howitworks_title": "Check a Vehicle Full History in 4 Simple Steps",
-  "howitworks_subtitle": "Get complete vehicle insights including ownership, mileage accuracy, accident history, and theft records in seconds.",
-
-  "howitworks_step1_title": "Enter Vehicle Details",
-  "howitworks_step1_desc": "Start by entering the VIN or license plate number to begin your vehicle report.",
-  "howitworks_step1_link": "Start Search",
-
-  "howitworks_step2_title": "Instant Data Scan",
-  "howitworks_step2_desc": "We instantly scan global databases to collect verified vehicle history information.",
-  "howitworks_step2_link": "View Process",
-
-  "howitworks_step3_title": "Get Full History Report",
-  "howitworks_step3_desc": "Access detailed records including ownership, mileage, accidents, and damage reports.",
-  "howitworks_step3_link": "See Report",
-
-  "howitworks_step4_title": "Make a Confident Decision",
-  "howitworks_step4_desc": "Use verified insights to avoid risky or stolen vehicles and buy smarter.",
-  "howitworks_step4_link": "Buy Smart",
-
-  "howitworks_cta": "Get Your Vehicle Report Now",
-
-  "testimonials_title": "Trusted by real buyers worldwide",
+  "testimonials_title": "Trusted by real buyers nationwide",
   "testimonials_subtitle": "See how AutoFactsCheck helps people make smarter and safer vehicle decisions.",
   "testimonials_add_review": "Write a Review",
   "testimonials_trusted_title": "Trusted by users worldwide",

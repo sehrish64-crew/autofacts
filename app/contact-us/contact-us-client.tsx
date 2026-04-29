@@ -21,7 +21,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: 'Office',
-    details: ['Office No 025-026 Naklath 286'],
+    details: [' 8 8 The Green STE A,, Dover, 19901, DE, United States'],
     gradient: `from-[${PRIMARY}] to-black`
   }
 ]
@@ -95,7 +95,7 @@ export default function ContactUsClient() {
           </h1>
 
           <p className="text-gray-600 mt-4 text-lg">
-            We’re here to help you with vehicle history reports & support anytime.
+            We're here to help you with Quick Transportation LLC services & support anytime.
           </p>
         </div>
 

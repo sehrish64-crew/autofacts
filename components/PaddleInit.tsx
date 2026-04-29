@@ -21,9 +21,9 @@ const PADDLE_SCRIPT_URL = 'https://cdn.paddle.com/paddle/v2/paddle.js'
 const PADDLE_CLIENT_TOKEN = process.env.NEXT_PUBLIC_PADDLE_BILLING_TOKEN || ''
 
 const PACKAGE_INFO: Record<'basic' | 'standard' | 'premium', { color: string; description: string }> = {
-  basic: { color: 'bg-blue-500 hover:bg-blue-600', description: 'Essential vehicle history' },
+  basic: { color: 'bg-blue-500 hover:bg-blue-600', description: 'Essential transportation service' },
   standard: { color: 'bg-cyan-500 hover:bg-cyan-600', description: 'Comprehensive report' },
-  premium: { color: 'bg-primary hover:bg-primary/90', description: 'Complete vehicle history' },
+  premium: { color: 'bg-primary hover:bg-primary/90', description: 'Complete transportation service' },
 }
 
 const PACKAGE_NAMES: Record<'basic' | 'standard' | 'premium', string> = {

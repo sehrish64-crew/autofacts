@@ -28,7 +28,7 @@ export function getLocalBusinessSchema() {
       '@type': 'Country',
       name: 'Global',
     },
-    serviceType: 'Vehicle History Reports',
+    serviceType: 'Quick Transportation LLC',
   };
 }
 
@@ -37,7 +37,7 @@ export function getProductSchema() {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: 'Car History Report',
-    description: "Complete vehicle history check from 900+ global databases",
+    description: "Complete Quick Transportation LLC services from trusted logistics partners",
     brand: {
       '@type': 'Brand',
       name: 'AutoRevealed',

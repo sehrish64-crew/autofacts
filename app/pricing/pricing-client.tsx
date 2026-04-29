@@ -5,7 +5,7 @@ import { Check, Sparkles, Zap, Crown } from 'lucide-react'
 import Image from 'next/image'
 import { useCountry } from '@/contexts/CountryContext'
 import { useTranslations } from '@/lib/translations'
-import GetReportForm from '@/components/GetReportForm'
+// import GetReportForm from '@/components/GetReportForm'
 
 import { PRICING_MAP, CURRENCY_SYMBOLS, formatCurrency } from '@/lib/prices'
 
@@ -13,8 +13,7 @@ const PRIMARY = "#b1a7a6"
 
 const basePricingPlans = [
   {
-    name: 'Premium',
-    badge: 'GOLD',
+    name: 'Out of State',
     badgeColor: `bg-[${PRIMARY}]`,
     priceKey: 'premium' as const,
     icon: Crown,
@@ -22,22 +21,10 @@ const basePricingPlans = [
     borderColor: `border-[${PRIMARY}]`,
     iconBg: 'bg-gray-100',
     iconColor: `text-[${PRIMARY}]`,
-    features: [
-      'All Premium Features',
-      'Accident Records',
-      'Theft Records',
-      'Salvage Records',
-      'Open Recalls',
-      'Odometer Readings',
-      'Loan Details',
-      'Market Value',
-      'Specifications',
-    ],
     buttonText: 'Select Plan',
   },
   {
-    name: 'Basic',
-    badge: 'MOST POPULAR',
+    name: 'In State',
     badgeColor: 'bg-gray-600',
     priceKey: 'basic' as const,
     icon: Zap,
@@ -45,36 +32,29 @@ const basePricingPlans = [
     borderColor: 'border-gray-500',
     iconBg: 'bg-gray-100',
     iconColor: 'text-gray-700',
-    features: [
-      'Accident Records',
-      'Theft Records',
-      'Salvage Records',
-      'Open Recalls',
-      'Lease Records',
-    ],
     buttonText: 'Select Plan',
   },
-  {
-    name: 'Standard',
-    badge: 'DIAMOND',
-    badgeColor: 'bg-gray-500',
-    priceKey: 'standard' as const,
-    icon: Sparkles,
-    popular: false,
-    borderColor: 'border-gray-400',
-    iconBg: 'bg-gray-100',
-    iconColor: 'text-gray-600',
-    features: [
-      'Accident Records',
-      'Theft Records',
-      'Salvage Records',
-      'Open Recalls',
-      'Odometer Readings',
-      'Loan Details',
-      'Market Value',
-    ],
-    buttonText: 'Select Plan',
-  },
+  // {
+  //   name: 'Standard',
+  //   badge: 'DIAMOND',
+  //   badgeColor: 'bg-gray-500',
+  //   priceKey: 'standard' as const,
+  //   icon: Sparkles,
+  //   popular: false,
+  //   borderColor: 'border-gray-400',
+  //   iconBg: 'bg-gray-100',
+  //   iconColor: 'text-gray-600',
+  //   features: [
+  //     'Accident Records',
+  //     'Theft Records',
+  //     'Salvage Records',
+  //     'Open Recalls',
+  //     'Odometer Readings',
+  //     'Loan Details',
+  //     'Market Value',
+  //   ],
+  //   buttonText: 'Select Plan',
+  // },
 ]
 
 export default function PricingClient() {
@@ -129,16 +109,16 @@ export default function PricingClient() {
             </div>
 
             <h1 className="text-4xl md:text-6xl font-bold text-gray-900">
-              Choose Your Plan
+Select Your Deposit Plan
             </h1>
 
-            <p className="mt-4 text-gray-600 text-lg">
-              Get instant vehicle history reports with trusted data sources.
-            </p>
+            {/* <p className="mt-4 text-gray-600 text-lg">
+              Get instant Quick Transportation LLC services with trusted logistics partners.
+            </p> */}
           </div>
 
           {/* Cards */}
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 gap-8">
 
             {pricingPlans.map((plan, i) => (
               <div
@@ -150,9 +130,7 @@ export default function PricingClient() {
                 ${plan.borderColor}`}
               >
 
-                <div className={`absolute top-0 left-0 px-3 py-1 text-xs font-bold text-white ${plan.badgeColor}`}>
-                  {plan.badge}
-                </div>
+
 
                 <div className="p-8 text-center">
 
@@ -169,14 +147,7 @@ export default function PricingClient() {
 
                   <p className="text-sm text-gray-500 mt-2">One-time payment</p>
 
-                  <div className="mt-6 space-y-2 text-left">
-                    {plan.features.map((f, idx) => (
-                      <div key={idx} className="flex items-center gap-2">
-                        <Check className={`w-4 h-4 text-[${PRIMARY}]`} />
-                        <span className="text-sm text-gray-700">{f}</span>
-                      </div>
-                    ))}
-                  </div>
+
 
                   <button
                     onClick={() => handleSelectPlan(plan.priceKey)}
@@ -193,20 +164,20 @@ export default function PricingClient() {
           </div>
 
           {/* Note */}
-          <div className="text-center mt-12 text-gray-600 text-sm space-y-2">
+          {/* <div className="text-center mt-12 text-gray-600 text-sm space-y-2">
             <p>✔ One-time payment only — no subscriptions</p>
             <p>✔ 14-day money-back guarantee</p>
             <p>✔ Instant digital delivery</p>
-          </div>
+          </div> */}
 
         </div>
       </div>
 
-      <GetReportForm
+      {/* <GetReportForm
         isOpen={isFormOpen}
         onClose={() => setIsFormOpen(false)}
         preselectedPackage={selectedPlan}
-      />
+      /> */}
     </>
   )
 }

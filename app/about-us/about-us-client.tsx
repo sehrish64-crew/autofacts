@@ -2,44 +2,44 @@
 
 import { useState, useEffect } from 'react'
 import {
-  Shield, Users, Globe2, CheckCircle2, Database, Clock,
-  Award, Heart, Zap, Eye
+  Shield, Users, Globe2, CheckCircle2, Truck, Clock,
+  Award, Heart, Zap, MapPin
 } from 'lucide-react'
 import Image from 'next/image'
 
 const PRIMARY = "#b1a7a6"
 
 const stats = [
-  { value: 900, suffix: '+', label: 'Data Sources Worldwide', icon: Database },
-  { value: 5, suffix: 'M+', label: 'Vehicle Reports Delivered', icon: CheckCircle2 },
-  { value: 50, suffix: '+', label: 'Countries Supported', icon: Globe2 },
+  { value: 5000, suffix: '+', label: 'Vehicles Transported', icon: Truck },
+  { value: 98, suffix: '%', label: 'On-Time Delivery Rate', icon: CheckCircle2 },
+  { value: 50, suffix: '+', label: 'States & Regions Covered', icon: MapPin },
   { value: 24, suffix: '/7', label: 'Customer Support', icon: Clock }
 ]
 
 const values = [
   {
     icon: Shield,
-    title: 'Reliable & Verified Vehicle Data',
+    title: 'Safe & Secure Transport',
     description:
-      'We source vehicle information from trusted global databases to ensure every report is accurate, verified, and continuously updated for your peace of mind.'
+      'Your vehicle is your investment. We ensure every car is handled with the utmost care, fully insured, and protected throughout the entire journey to its destination.'
   },
   {
     icon: Users,
-    title: 'Designed for Buyers & Sellers',
+    title: 'Reliable Professional Team',
     description:
-      'Our platform empowers both buyers and sellers with full transparency, helping them make safe, confident, and informed decisions every time.'
-  },
-  {
-    icon: Eye,
-    title: 'Complete Transparency Report',
-    description:
-      'We uncover full vehicle history including accidents, mileage records, ownership changes, and hidden issues before you make a purchase.'
+      'Our experienced drivers and logistics team are dedicated to providing excellent service with transparent communication at every step of the transport process.'
   },
   {
     icon: Zap,
-    title: 'Instant Digital Reports',
+    title: 'Fast & Efficient Delivery',
     description:
-      'Get fast, real-time vehicle reports powered by advanced systems so you never have to wait when making important decisions.'
+      'We offer quick turnaround times with flexible scheduling options. Your vehicle arrives on time, every time, in perfect condition.'
+  },
+  {
+    icon: Award,
+    title: 'Industry Leading Service',
+    description:
+      'With years of experience in vehicle transportation, we maintain the highest standards of quality and professionalism in the industry.'
   }
 ]
 
@@ -85,16 +85,15 @@ export default function AboutUsClient() {
         <div className="container mx-auto px-4 py-20 text-center max-w-4xl">
 
           <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#b1a7a6]/10 text-[#b1a7a6] font-semibold border border-[#b1a7a6]/20">
-            <Shield size={16} /> About AutoFactsCheck
+            <Truck size={16} /> Quick Transportation LLC
           </span>
 
           <h1 className="text-4xl md:text-6xl font-extrabold mt-6 leading-tight">
-            Driving <span className="text-[#b1a7a6]">Trust</span> Through Vehicle Data
+            Reliable Car <span className="text-[#b1a7a6]">Transport</span> Services
           </h1>
 
           <p className="text-gray-600 mt-5 text-lg">
-            AutoFactsCheck is a digital vehicle history platform built to help people make safer,
-            smarter, and more transparent car buying decisions.
+           AutoFactsCheck Quick Transportation LLC is dedicated to providing the most reliable car transport services available. With years of experience in the industry, we understand the importance of safe and timely vehicle shipping.
           </p>
 
         </div>
@@ -130,25 +129,23 @@ export default function AboutUsClient() {
           <div className="space-y-5">
 
             <h2 className="text-3xl md:text-5xl font-bold">
-              Why We Built <span className="text-[#b1a7a6]">AutoFactsCheck</span>
+              Our <span className="text-[#b1a7a6]">Commitment</span> to You
             </h2>
 
             <p className="text-gray-600 leading-relaxed">
-              Buying a used car can be risky. Hidden accidents, mileage fraud, and incomplete history
-              often lead to financial loss. We created AutoFactsCheck to solve this problem.
+              Quick Transportation LLC is dedicated to providing the most reliable car transport services available. With years of experience in the industry, we understand the importance of safe and timely vehicle shipping.
             </p>
 
             <p className="text-gray-600">
-              Our platform gives you instant access to verified vehicle history reports so you can
-              avoid scams and make confident decisions before buying any vehicle.
+              Our team is passionate about ensuring that your vehicle reaches its destination in perfect condition. Whether you're relocating, buying a car from a distance, or need professional vehicle shipping, we've got you covered.
             </p>
 
             <div className="flex gap-4 pt-2">
               <div className="flex items-center gap-2 text-gray-700">
-                <Award className="text-[#b1a7a6]" /> Trusted Reports
+                <Award className="text-[#b1a7a6]" /> Trusted Service
               </div>
               <div className="flex items-center gap-2 text-gray-700">
-                <Heart className="text-[#b1a7a6]" /> User Focused
+                <Heart className="text-[#b1a7a6]" /> Customer Focused
               </div>
             </div>
 
@@ -167,9 +164,9 @@ export default function AboutUsClient() {
               />
 
               <div className="absolute bottom-0 w-full bg-gradient-to-t from-black/70 p-6 text-white">
-                <h3 className="text-xl font-bold">Global Vehicle Intelligence</h3>
+                <h3 className="text-xl font-bold">Safe & Reliable Transport</h3>
                 <p className="text-sm text-white/80">
-                  Accurate data • Real-time reports • Trusted insights
+                  Professional drivers • Full insurance • On-time delivery
                 </p>
               </div>
 
@@ -184,10 +181,10 @@ export default function AboutUsClient() {
 
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold">
-            Our <span className="text-[#b1a7a6]">Core Values</span>
+            Why Choose <span className="text-[#b1a7a6]">Quick Transportation</span>
           </h2>
           <p className="text-gray-600 mt-3">
-            The principles that define how we build trust and deliver value
+            The values and standards that make us your trusted transport partner
           </p>
         </div>
 
@@ -214,15 +211,15 @@ export default function AboutUsClient() {
       <div className="bg-gradient-to-r from-[#b1a7a6] to-black py-16 text-center text-white">
 
         <h2 className="text-3xl md:text-5xl font-bold">
-          Start Your Vehicle Check Today
+          Ready to Transport Your Vehicle?
         </h2>
 
         <p className="text-white/80 mt-3">
-          Get instant reports and protect yourself from risky car purchases
+          Contact us today to learn more about our vehicle transport services and get the best quote for your needs.
         </p>
 
         <button className="mt-6 bg-white text-[#b1a7a6] hover:bg-gray-200 font-bold px-8 py-3 rounded-xl">
-          Get Report Now
+          Get Quote Now
         </button>
 
       </div>

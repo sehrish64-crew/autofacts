@@ -99,16 +99,14 @@ export default function Testimonials() {
           </Button>
         </div>
 
-        {/* VIDEO SECTION */}
+        {/* IMAGE SECTION */}
         <div className={`relative h-80 rounded-3xl overflow-hidden mb-16 shadow-2xl transition-all duration-1000 ${
           isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
         }`}>
 
-          <video
-            src="/accidental.mp4"
-            autoPlay
-            muted
-            loop
+          <img
+            src="/truck.jpg"
+            alt="Trusted by users worldwide"
             className="w-full h-full object-cover"
           />
 

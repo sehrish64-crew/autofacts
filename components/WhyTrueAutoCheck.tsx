@@ -72,7 +72,7 @@ export default function WhyAutoFactsCheck() {
                   }`}
               >
                 <p className="text-xs sm:text-base md:text-xl lg:text-2xl font-semibold text-white mb-2 sm:mb-3 md:mb-4">
-                  for a vehicle history report
+                  for Quick Transportation LLC services
                 </p>
                 <p className="text-2xs sm:text-xs md:text-base lg:text-lg text-white/90 leading-relaxed">
                   Verify the VIN number and gain valuable insights before buying a used car. Get started today for peace of mind.
@@ -139,7 +139,7 @@ export default function WhyAutoFactsCheck() {
                 </div>
               </div>
 
-              {/* Vehicle History Card */}
+              {/* Quick Transportation Card */}
               <div className="group animate-fade-in-up" style={{ animationDelay: '0.5s' }}>
                 <div className="bg-white border border-gray-200 rounded-2xl p-8 hover:border-amber-500 hover:shadow-xl hover:-translate-y-2 transition-all duration-500 h-full flex flex-col">
                   <div className="inline-flex w-12 h-12 bg-primary/20 rounded-xl items-center justify-center text-primary font-bold text-xl mb-6 group-hover:bg-primary group-hover:text-primary-foreground group-hover:scale-110 transition-all duration-300">
@@ -213,7 +213,7 @@ export default function WhyAutoFactsCheck() {
               </div>
             </SwiperSlide>
 
-            {/* Vehicle History Card */}
+            {/* Quick Transportation Card */}
             <SwiperSlide>
               <div className="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 min-h-64 flex flex-col justify-between transform transition-all duration-300">
                 <div>

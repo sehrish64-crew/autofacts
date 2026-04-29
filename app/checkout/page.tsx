@@ -2,8 +2,8 @@ import React from 'react'
 import PaddleInit from '@/components/PaddleInit'
 
 export const metadata = {
-  title: 'Checkout | Vehicle History Report',
-  description: 'Complete your purchase of a vehicle history report with Paddle secure checkout.',
+  title: 'Checkout | Quick Transportation LLC',
+  description: 'Complete your purchase of Quick Transportation LLC services with Paddle secure checkout.',,
 }
 
 export default function CheckoutPage() {

@@ -66,25 +66,24 @@ export default function WhyAutoFactsCheck() {
 
               <div>
                 <p className="text-white text-lg font-semibold">
-                  For a vehicle history report
+                  for Quick Transportation LLC services
                 </p>
-                <p className="text-white/80 text-sm md:text-base">
-Check the VIN information to avoid buying a risky vehicle.                </p>
+                <p className="text-white/80 text-sm md:text-base">              </p>
               </div>
-
+{/* 
               <button
                 onClick={() => setIsFormOpen(true)}
                 className="px-6 py-3 bg-gradient-to-r from-[#b1a7a6] to-[#8f8685] text-white font-bold rounded-xl shadow-lg hover:scale-105 transition-all duration-300"
               >
                 Check VIN Now
-              </button>
+              </button> */}
 
             </div>
           </div>
         </div>
 
         {/* DESKTOP CARDS */}
-        <div className="hidden md:grid grid-cols-4 gap-6">
+        {/* <div className="hidden md:grid grid-cols-4 gap-6">
 
           {[
             {
@@ -126,7 +125,7 @@ Check the VIN information to avoid buying a risky vehicle.                </p>
             </div>
           ))}
 
-        </div>
+        </div> */}
 
         {/* TRUST SECTION */}
         <div className="mt-20 rounded-3xl overflow-hidden relative">
@@ -140,7 +139,7 @@ Check the VIN information to avoid buying a risky vehicle.                </p>
                 1,000,000+ Trusted Users
               </h3>
               <p className="text-white/80">
-                Across 150+ countries using secure VIN reports.
+                All across the country using secure Transportation Service.
               </p>
             </div>
 

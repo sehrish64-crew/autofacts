@@ -37,10 +37,11 @@ export default function Footer() {
           <p className="text-[11px] sm:text-xs md:text-sm text-[#d3d3d3]/80 leading-relaxed">
 
             <span className="block mb-2">
-              Vehicle History Report VIN Reports. All Rights Reserved. {new Date().getFullYear()} © AutoFactsCheck. Use of this Website constitutes acceptance of{' '}
+           
+           All Rights Reserved. {new Date().getFullYear()} © AutoFactsCheck. Use of this Website constitutes acceptance of{' '}
             </span>
 
-            <Link href="/terms" className="text-[#d3d3d3] hover:text-white transition">
+            {/* <Link href="/terms" className="text-[#d3d3d3] hover:text-white transition">
               <u> Terms & Conditions</u>
             </Link>
             {' , '}
@@ -50,10 +51,10 @@ export default function Footer() {
             {' , '}
             <Link href="/refund-policy" className="text-[#d3d3d3] hover:text-white transition">
               <u> Refund Policy</u>
-            </Link>
+            </Link> */}
 
             <span className="block mt-2">
-              This site is owned and operated by Vehicle History Report - an approved NMVTIS data provider.
+              This site is owned and operated by Quik Transportation LLC
               <span className="text-[#d3d3d3]"> Email: Info@AutoFactsCheck.com</span>
             </span>
 
