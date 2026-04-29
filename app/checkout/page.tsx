@@ -3,7 +3,7 @@ import PaddleInit from '@/components/PaddleInit'
 
 export const metadata = {
   title: 'Checkout | Quick Transportation LLC',
-  description: 'Complete your purchase of Quick Transportation LLC services with Paddle secure checkout.',,
+  description: 'Complete your purchase of Quick Transportation LLC services with Paddle secure checkout.',
 }
 
 export default function CheckoutPage() {
